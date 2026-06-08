@@ -13,13 +13,31 @@ body {
 .display-flex {
   display: flex;
 }
+.btn-primary {
+  background-color: #e6533c;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 46px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+.btn-secondary {
+  background-color: black;
+  padding: 8px 20px;
+  border: 2px solid white;
+  border-radius: 46px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #ffffff;
+}
 
 /* header-styles */
 
 /* navbar-related styles */
 
 .navbar {
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: center;
 }
 .fitness {
@@ -43,4 +61,23 @@ body {
   text-decoration: none;
   font-size: 1.125rem;
   font-weight: 400px;
+  align-items: center;
+  justify-content: center;
+}
+.nav-content {
+  color: #ffffff;
+}
+.content-text {
+  max-width: 600px;
+  margin: 90px 190px 80px 90px;
+}
+.content-title {
+  font-size: 5rem;
+}
+.special-case {
+  font-family: Miama;
+  font-style: italic;
+}
+.content-img img {
+  width: 350;
 }
