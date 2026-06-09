@@ -64,20 +64,42 @@ body {
   align-items: center;
   justify-content: center;
 }
-.nav-content {
+.navbar,
+.banner {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* banner related styles */
+
+.banner {
   color: #ffffff;
 }
-.content-text {
+.banner-content {
   max-width: 600px;
   margin: 90px 190px 80px 90px;
+  text-align: center;
 }
-.content-title {
+.banner-title {
   font-size: 5rem;
+}
+.banner-description {
+  font-weight: 400;
+  font-size: 1rem;
 }
 .special-case {
   font-family: Miama;
   font-style: italic;
 }
-.content-img img {
-  width: 350;
+.banner-image {
+  width: 100%;
+}
+
+/* responsive media query */
+@media screen and (max-width: 576px) {
+  .navbar,
+  .nav-links,
+  .banner {
+    flex-direction: column;
+  }
 }
